@@ -17,4 +17,4 @@ int log2(int pointNumber){
     }
     if(count>=12)count=12;
     return count;
-} 
+}
